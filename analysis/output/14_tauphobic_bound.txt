@@ -1,0 +1,4 @@
+off phi=135 (xi_mu > 0): A < 0.325  ->  |xi_mu| = |xi_e| < 0.229
+off phi=315 (xi_mu < 0): A < 0.097  ->  |xi_mu| = |xi_e| < 0.068
+full phi=135 (xi_mu > 0): A < 0.058  ->  |xi_mu| = |xi_e| < 0.041
+full phi=315 (xi_mu < 0): A < 0.090  ->  |xi_mu| = |xi_e| < 0.064

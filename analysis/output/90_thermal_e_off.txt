@@ -1,0 +1,8 @@
+# 90 — Role of the e+- thermal potential at the V_lep level crossing, along L_mu - L_tau with V_lep (normal ordering).
+# code xi_mu | thermal on: xi_e  T_x  [frac] | off: xi_e  T_x  [frac] | ratio off/on
+SFC -0.0650 | +0.01901 Tx 4.92 | +0.00526 Tx 4.38 | 0.277
+SFC +0.0354 | -0.00567 Tx 3.29 | +0.00053 Tx 4.41 | -0.093
+SFC -0.6758 | +0.17989 Tx 4.99 | +0.03854 Tx 4.38 | 0.214
+X12 -0.0650 | +0.02711 Tx 4.83 frac 0.636 | -0.00099 Tx 3.76 frac -0.023 | -0.037
+X12 +0.0354 | -0.00744 Tx 2.49 frac -0.321 | -0.00048 Tx 3.82 frac -0.021 | 0.064
+X12 -0.6758 | +0.42597 Tx 4.86 frac 0.961 | +0.14241 Tx 4.24 frac 0.321 | 0.334

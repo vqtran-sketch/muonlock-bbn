@@ -1,0 +1,10 @@
+# 27 — Effect of sterile-neutrino production on BBN (depletion of L_mu).
+# case xi_e xi_mu xi_tau (20 MeV) | results (NH, with H_lep)
+univLBT_pre        +0.01600 +0.01600 +0.01600 | xi_e^BBN +0.016008 Yp 0.243245 Neff 3.04438
+univLBT_post5      +0.01600 +0.01352 +0.01600 | xi_e^BBN +0.014911 Yp 0.243513 Neff 3.04468
+univD_pre          +0.04200 +0.04200 +0.04200 | xi_e^BBN +0.042004 Yp 0.237179 Neff 3.04620
+univD_post5        +0.04200 +0.03948 +0.04200 | xi_e^BBN +0.040902 Yp 0.237445 Neff 3.04645
+line0.0023_pre     +0.00000 -0.06500 +0.06500 | xi_e^BBN +0.017229 Yp 0.242975 Neff 3.04557
+line0.0023_post5   +0.00000 -0.06253 +0.06500 | xi_e^BBN +0.017664 Yp 0.242873 Neff 3.04551
+line0.0061_pre     +0.00000 +0.17100 -0.17100 | xi_e^BBN -0.039917 Yp 0.256661 Neff 3.05107
+line0.0061_post5   +0.00000 +0.16862 -0.17100 | xi_e^BBN -0.040331 Yp 0.256760 Neff 3.05093

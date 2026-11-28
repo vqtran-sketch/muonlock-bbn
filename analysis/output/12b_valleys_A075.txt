@@ -1,0 +1,6 @@
+full A=0.75 phi*= 158.20 xi_e=+0.0163 Neff=3.0547 Yp=0.2433 dchi2=  2.94 ALLOWED
+full A=0.75 phi*= 337.73 xi_e=+0.0167 Neff=3.0518 Yp=0.2432 dchi2=  3.12 ALLOWED
+off A=0.75 bracket [85,95] no sign change (xi_e +0.0963, +0.1137)
+off A=0.75 phi*= 147.73 xi_e=-0.0005 Neff=3.0698 Yp=0.2472 dchi2=  1.36 ALLOWED
+off A=0.75 bracket [265,275] no sign change (xi_e -0.1137, -0.1134)
+off A=0.75 phi*= 327.73 xi_e=+0.0005 Neff=3.0698 Yp=0.2470 dchi2=  1.02 ALLOWED

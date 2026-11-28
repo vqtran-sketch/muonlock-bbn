@@ -1,0 +1,5 @@
+valley v_mu_on_A1_155 m=50 iterated from 1.084: s=4.341e-15:1.003 => sin^2 2theta_DM = 4.330e-15
+0.0023 m=40 iterated from mu_L0.0023_m40 (1.444): s=4.049e-14:1.008 => sin^2 2theta_DM = 4.017e-14
+0.0061 m=10 iterated from mu_L0.0061_m10 (1.170): s=1.028e-13:1.025 => sin^2 2theta_DM = 1.003e-13
+0.0061 m=40 iterated from mu_L0.0061_m40 (1.232): s=1.402e-14:1.004 => sin^2 2theta_DM = 1.397e-14
+0.0061 m=50 iterated from mu_L0.0061_m50 (1.152): s=1.097e-14:1.002 => sin^2 2theta_DM = 1.095e-14

@@ -1,0 +1,9 @@
+# 87 — Dependence of xi_e at BBN on the start temperature T0 of the evolution.
+# T0[MeV]  xi_e(1.5 MeV)  ratio to T0=20
+   30  +0.019014  1.0002
+   20  +0.019011  1.0000
+   15  +0.019011  1.0000
+   10  +0.019011  1.0000
+    8  +0.019005  0.9997
+    6  +0.018954  0.9970
+    5  +0.018096  0.9519

@@ -1,0 +1,7 @@
+universal nu_mu m=50: rerun at s_DM=1.830e-14 -> Omega/Omega_DM = 1.070 -> s_DM(iter) = 1.710e-14
+mu on_A1_155 L=(-0.0288,+0.0134,+0.0154) Leff=0.0134 m=50: s0=4.707e-15 Omega/Omega_DM=1.084 -> sin^2 2theta_DM = 4.341e-15 La_fin=0.01343 (791s)
+mu on_A2_334 L=(-0.0577,+0.0281,+0.0296) Leff=0.0281 m=50: s0=1.870e-15 Omega/Omega_DM=0.810 -> sin^2 2theta_DM = 2.307e-15 La_fin=0.02813 (1020s)
+mu off_A2.5_147 L=(-0.0711,+0.0462,+0.0249) Leff=0.0462 m=50: s0=1.007e-15 Omega/Omega_DM=0.797 -> sin^2 2theta_DM = 1.264e-15 La_fin=0.04615 (1203s)
+e on_A1_155 L=(+0.0288,-0.0134,-0.0154) Leff=0.0288 m=50: s0=1.814e-15 Omega/Omega_DM=1.014 -> sin^2 2theta_DM = 1.788e-15 La_fin=0.02882 (962s)
+e on_A2_334 L=(+0.0577,-0.0281,-0.0296) Leff=0.0577 m=50: s0=7.620e-16 Omega/Omega_DM=1.065 -> sin^2 2theta_DM = 7.156e-16 La_fin=0.05769 (1196s)
+e off_A2.5_147 L=(+0.0711,-0.0462,-0.0249) Leff=0.0711 m=50: s0=5.871e-16 Omega/Omega_DM=1.062 -> sin^2 2theta_DM = 5.527e-16 La_fin=0.07107 (1263s)

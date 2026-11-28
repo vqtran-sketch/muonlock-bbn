@@ -1,0 +1,6 @@
+COFLASY NH off xie=-0.0197 Yp=0.2518 Neff=3.0531
+COFLASY NH full xie=+0.0578 Yp=0.2337 Neff=3.0574
+sfqke NH full xie=+0.0572
+COFLASY IH off xie=+0.0435 Yp=0.2369 Neff=3.0535
+COFLASY IH full xie=-0.0240 Yp=0.2528 Neff=3.0545
+sfqke IH full xie=-0.0242

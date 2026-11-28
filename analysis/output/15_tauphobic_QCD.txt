@@ -1,0 +1,5 @@
+# QCD thresholds on xi_e = -xi_mu (> 0 only): RL 0.038, x3 0.115; leptoflavorgenesis point xi_e = 0.23
+off  phi=135 (xi_mu > 0): |xi_e^ini| < 0.229 (obs) 0.141 (exp) 0.488 (Domcke crit)
+off  phi=315 (xi_mu < 0): |xi_e^ini| < 0.068 (obs) 0.134 (exp) 0.465 (Domcke crit) | LFG point (A=0.327): xi_e^BBN=-0.020, Y_p=0.2518: obs pull +3.6 sig, exp pull +2.8 sig
+full phi=135 (xi_mu > 0): |xi_e^ini| < 0.041 (obs) 0.060 (exp) 0.172 (Domcke crit)
+full phi=315 (xi_mu < 0): |xi_e^ini| < 0.064 (obs) 0.037 (exp) 0.159 (Domcke crit) | LFG point (A=0.327): xi_e^BBN=+0.059, Y_p=0.2334: obs pull -4.5 sig, exp pull -4.9 sig

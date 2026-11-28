@@ -1,0 +1,31 @@
+# 33 — Bounds along L_mu - L_tau with V_lep (normal ordering) from the momentum-resolved code with full collisions.
+# xi_mu | sfqke_fc xi_e(1.5) xi_e(0.8) | min sync margin
+-0.6758 | +0.17984 +0.17566 | 69.8
+-0.1800 | +0.04761 +0.04662 | 8.2
+-0.1600 | +0.04271 +0.04177 | 6.1
+-0.1400 | +0.03800 +0.03706 | 2.9
+-0.1200 | +0.03305 +0.03220 | 4.2
+-0.1000 | +0.02810 +0.02739 | 6.3
+-0.0800 | +0.02310 +0.02245 | 5.8
+-0.0750 | +0.02177 +0.02113 | 5.5
+-0.0707 | +0.02058 +0.01989 | 4.9
+-0.0650 | +0.01902 +0.01663 | 4.2
+-0.0600 | +0.01642 +0.01599 | 9.6
+-0.0550 | +0.01569 +0.01524 | 2.9
+-0.0354 | +0.00573 +0.00596 | 27.3
++0.0354 | -0.00562 -0.00369 | 34.2
++0.0400 | -0.00924 -0.00833 | 50.1
++0.0450 | -0.01330 -0.01264 | 61.6
++0.0500 | -0.01513 -0.01405 | 58.3
++0.0600 | -0.01487 -0.01817 | 57.4
++0.0707 | -0.01465 -0.01944 | 55.3
++0.1600 | -0.03795 -0.03981 | 19.9
++0.1800 | -0.04300 -0.04224 | 21.4
++0.6758 | -0.17556 -0.17201 | 80.9
+# bound (xi_e at 1.5 MeV, theory error none): xi_mu>0 |xi_mu| < 0.035244845893458665, xi_mu<0 |xi_mu| < 0.05764821686725276 | Domcke criteria first failing between (0.16, 0.18) (xi_mu>0) and (0.14, 0.16) (xi_mu<0)
+# bound (xi_e at 1.5 MeV, theory error 14%(+)2%): xi_mu>0 |xi_mu| < 0.0354691703502072, xi_mu<0 |xi_mu| < 0.061199760679997196 | Domcke criteria first failing between (0.16, 0.18) (xi_mu>0) and (0.14, 0.16) (xi_mu<0)
+# bound (xi_e at 0.8 MeV, theory error none): xi_mu>0 |xi_mu| < 0.03704513357483372, xi_mu<0 |xi_mu| < 0.060736190493132766 | Domcke criteria first failing between (0.16, 0.18) (xi_mu>0) and (0.16, 0.18) (xi_mu<0)
+# bound (xi_e at 0.8 MeV, theory error 14%(+)2%): xi_mu>0 |xi_mu| < 0.037205272075403494, xi_mu<0 |xi_mu| < 0.06574290567164887 | Domcke criteria first failing between (0.16, 0.18) (xi_mu>0) and (0.16, 0.18) (xi_mu<0)
+# collisions x0.5 at xi_mu=-0.065: xi_e(1.5) +0.02290 (+20.4%), xi_e(0.8) +0.02270 (+36.5%)
+# collisions x2 at xi_mu=-0.065: xi_e(1.5) +0.01257 (-33.9%), xi_e(0.8) +0.01194 (-28.2%)
+# COFLASY-based bounds (Letter): xi_mu>0 0.035, xi_mu<0 0.065 (with theory error); Domcke criteria 0.171 / 0.165

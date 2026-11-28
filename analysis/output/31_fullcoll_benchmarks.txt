@@ -1,0 +1,44 @@
+# 31_fullcoll_benchmarks — sfqke_fc (full collisions) along L_mu - L_tau, NH
+# CONFIG: {"N": 40, "ymax": 20.0, "Tend": 0.8, "n_out": 300, "steps": {"c_osc": 0.0025, "c_coll": 0.3, "c_cr": 0.05, "hmax": 0.002, "hcmax": 0.002}, "workers": 3, "off_ximu": [-0.804, -0.554, -0.283, 0.283, 0.554, 0.804], "on_ximu": [-0.0706749100041349, -0.065, -0.03535086295382621, 0.03535086295382621, 0.0706749100041349, -0.6758305943504437, 0.6758305943504437], "variants": [[0.0706749100041349, 0.5], [0.0706749100041349, 2.0], [0.6758305943504437, 0.5], [0.6758305943504437, 2.0]], "old_on_extra": [-0.065, -0.6758305943504437], "old": {"N": 8, "c_osc": 0.0025}}
+# grid: uniform y_k = k ymax/N; T_gamma(T_cm) from sfqke's entropy table (no nu heating back-reaction); start 20 MeV, FD.
+# xi_e(1.5) and xi_e(end = 0.8 MeV) from the oscillation-averaged nu_e asymmetry. 'old' = sfqke with Q6-Q9 collisions, N=8 GL.
+
+== 1) term OFF (lep=0, bary=0) vs NEVO (full transport, no charged-lepton potential), COFLASY off, old sfqke
+   xi_mu  | new xi_e(1.5) xi_e(end) | NEVO xi_e_fin | COFLASY off | old sfqke xi_e(1.5) xi_e(end) | new/NEVO  COF/NEVO  old/NEVO | sync margin min | run time
+   -0.804 | +0.01721 +0.01714 | +0.01753 | +0.02083 | +0.01679 +0.01652 |   0.98   1.19   0.94 | 890 | 649s (old 95s)
+   -0.554 | +0.01082 +0.01084 | +0.01071 | +0.01405 | +0.01030 +0.01017 |   1.01   1.31   0.95 | 589 | 533s (old 53s)
+   -0.283 | +0.00544 +0.00536 | +0.00541 | +0.00673 | +0.00572 +0.00562 |   0.99   1.24   1.04 | 292 | 440s (old 33s)
+   +0.283 | -0.00544 -0.00536 | -0.00546 | -0.00672 | -0.00572 -0.00562 |   0.98   1.23   1.03 | 292 | 441s (old 33s)
+   +0.554 | -0.01082 -0.01084 | -0.01070 | -0.01395 | -0.01030 -0.01017 |   1.01   1.30   0.95 | 589 | 532s (old 53s)
+   +0.804 | -0.01721 -0.01714 | -0.01754 | -0.02116 | -0.01679 -0.01652 |   0.98   1.21   0.94 | 890 | 646s (old 95s)
+
+== 2) term ON (lep=1, bary=1): new vs old sfqke (R2 or run here) vs COFLASY full (06f)
+   xi_mu   | new xi_e(1.5) xi_e(end) | old xi_e(1.5) xi_e(end) [src] | COFLASY | new/old(1.5) new/old(end) | new(end)/COF new(1.5)/COF | margin | time
+   -0.0707 | +0.02058 +0.01989 | +0.01967 +0.01920 [R2] | +0.01867 |  1.05  1.04 |  1.07  1.10 | 5 | 601s
+   -0.0650 | +0.01902 +0.01663 | +0.01826 +0.01781 [run31] | +0.01720 (interp.) |  1.04  0.93 |  0.97  1.11 | 4 | 554s
+   -0.0354 | +0.00573 +0.00596 | +0.00852 +0.00831 [R2] | +0.00898 |  0.67  0.72 |  0.66  0.64 | 27 | 606s
+   +0.0354 | -0.00562 -0.00369 | -0.00436 -0.00459 [R2] | -0.00703 |  1.29  0.80 |  0.52  0.80 | 34 | 893s
+   +0.0707 | -0.01465 -0.01944 | -0.01626 -0.01632 [R2] | -0.01639 |  0.90  1.19 |  1.19  0.89 | 55 | 436s
+   -0.6758 | +0.17984 +0.17566 | +0.17752 +0.17323 [run31] | +0.17368 |  1.01  1.01 |  1.01  1.04 | 70 | 793s
+   +0.6758 | -0.17556 -0.17201 | -0.17368 -0.16971 [R2] | -0.16956 |  1.01  1.01 |  1.01  1.04 | 81 | 744s
+
+== 3) collision rates x0.5 / x2 (all processes), term on; old sfqke reference variants in brackets
+   xi_mu=+0.0707: new xi_e(end) x0.5 -0.01979 (+1.8%), x1 -0.01944, x2 -0.01402 (-27.9%);  at 1.5 MeV +33.4% / +10.1%  [old x0.8/x1.25 (R2X): +9.9% / -10.5%]
+   xi_mu=+0.6758: new xi_e(end) x0.5 -0.24360 (+41.6%), x1 -0.17201, x2 -0.10316 (-40.0%);  at 1.5 MeV +41.4% / -38.9%  [old x0.5/x2 (C batch): +43.7% / -40.7%]
+
+== Convergence at xi_mu = +0.0707 (term on)
+   all step controls x0.5: xi_e(1.5) -0.01465 (-0.00%), xi_e(end) -0.01944 (-0.01%); time 865s vs 436s
+   N = 20 (dy = 1): xi_e(1.5) -0.01505 (+2.75%), xi_e(end) -0.02010 (+3.37%); time 82s vs 436s
+   N = 60 (dy = 1/3): xi_e(1.5) -0.01474 (+0.62%), xi_e(end) -0.01896 (-2.49%); time 1505s vs 436s
+   grid number-quadrature kappa_n - 1 = -4.4e-07 (N=40) (xi_e not renormalised)
+
+== 4) final nu_e spectra (oscillation-averaged, T_cm units), term on: number- vs energy-weighted xi_e, FD fit
+   xi_mu    | xi_N      xi_E      (xi_E/xi_N - 1) | fit: tau     xi_fit   max|n/FD_fit - 1| (y<=15) | (n-nb)/fit asym - 1 at y = 1,3,5,8,12
+   -0.0707 | +0.01989 +0.01965 (-1.23%) | 1.00244 +0.01880 4.59e-03 | +0.122 +0.042 +0.019 +0.005 -0.003
+   -0.0650 | +0.01663 +0.01646 (-1.01%) | 1.00241 +0.01574 4.51e-03 | +0.106 +0.043 +0.022 +0.007 -0.003
+   -0.0354 | +0.00596 +0.00587 (-1.53%) | 1.00244 +0.00551 4.46e-03 | +0.154 +0.067 +0.036 +0.011 -0.005
+   +0.0354 | -0.00369 -0.00359 (-2.63%) | 1.00237 -0.00328 4.30e-03 | +0.247 +0.104 +0.049 +0.012 -0.007
+   +0.0707 | -0.01944 -0.01903 (-2.14%) | 1.00242 -0.01756 5.09e-03 | +0.208 +0.090 +0.045 +0.013 -0.006
+   (per-bin n_e, nbar_e, n_mu, ... saved in analysis/output/31_fullcoll/new_*_lep1_x1.json, key 'spectra': n_avg/nb_avg oscillation-averaged, n_inst/nb_inst instantaneous; columns e, mu, tau)
+
+# total wall time of this invocation 5013s

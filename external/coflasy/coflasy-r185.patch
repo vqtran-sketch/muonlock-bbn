@@ -1,0 +1,128 @@
+diff --git a/coflasy-c.cpp b/coflasy-c.cpp
+index 38dc2e6..12977c0 100644
+--- a/coflasy-c.cpp
++++ b/coflasy-c.cpp
+@@ -614,6 +614,13 @@ int ode_fun(double t, const double y[], double f[], void *params){
+       e2          = mpl/_Tref_ * (2.*sqrt(2)*_GF_/pow(_MW_,2.)) * ( (7.*pow(_PI_,4.))/(180.*_Zeta3_) * pow(znu,1.) ) * ( density.rhomu(Tg) + density.pmu(Tg) );
+ 
+ 
++      /* Momentum-averaging test (added to COFLASY): effective momentum factor COFLASY_PEFF (default 1);
++         vacuum terms ~ <1/p> scaled by 1/peff, CP-even thermal terms ~ <p> scaled by peff. */
++      static double peff = -1.;
++      if (peff < 0.) { const char* pe = getenv("COFLASY_PEFF"); peff = pe ? atof(pe) : 1.0; }
++      d21 /= peff; d31 /= peff; e1 *= peff; e2 *= peff;
++
++
+       // self scattering potential
+       double vs;
+       vs          = adiabatic * pow(znu,3.) * mpl/_Tref_ * 3.*_Zeta3_/(2. * pow(_PI_,2.) * sqrt(2)) * _GF_ * pow(_Tref_/t,2.);
+@@ -1482,9 +1489,87 @@ int ode_fun(double t, const double y[], double f[], void *params){
+       f[18] = - zon * ( 1./4.*y[18] * ( Trace_dr_drb/Trace_r_rb - I_transfer/(t*Hubble*rhonu)) );
+       f[19] = zon * ( y[19]/t - (4*rhog + 3*rhoe_pe) / (_Tref_*(drhoe+drhog)) - I_transfer/(Hubble*_Tref_*(drhoe+drhog)) );
+ 
++      /* ---- Added to COFLASY: CP-odd matter potential of the residual charged-lepton asymmetries.
++         mu- <-> e- nubar_e nu_mu equilibrium: mu_mu - mu_numu = mu_e - mu_nue; charge neutrality Dn_e = -Dn_mu.
++         H_lep = sqrt2 GF diag(Dn_e, Dn_mu, 0) (physical, same sign for r and rbar blocks as V_s; dr/dt = -i[H,r]).
++         Enabled by environment variable COFLASY_LEP=1; scale by COFLASY_LEP_SCALE (default 1). ---- */
++      static int lep_on = -1; static double lep_scale = 1.0;
++      if (lep_on < 0) { const char* e = getenv("COFLASY_LEP"); lep_on = (e && atoi(e)==1) ? 1 : 0;
++                        const char* sc = getenv("COFLASY_LEP_SCALE"); if (sc) lep_scale = atof(sc); }
++      /* Baryon-induced electron excess, Dn_e = n_p - Dn_mu (charge neutrality), enabled by COFLASY_NP=1.
++         n_p = eta_B n_gamma X_p, eta_B = 6.1e-10, X_p = 1/(1+exp(-Q/T)) (n<->p equilibrium; adequate above 1 MeV). */
++      static int np_on = -1; if (np_on < 0) { const char* e = getenv("COFLASY_NP"); np_on = (e && atoi(e)==1) ? 1 : 0; }
++      if ((lep_on == 1 || np_on == 1) && Tg > 1.0) {
++            double s3 = sqrt(3.);
++            double r11 = y[0] + y[3] + y[8]/s3,  r22 = y[0] - y[3] + y[8]/s3;
++            double rb11 = y[9] + y[12] + y[17]/s3, rb22 = y[9] - y[12] + y[17]/s3;
++            double pref = 4./(3.*_Zeta3_);
++            /* znu^3 (r - rbar) = pref * (xi^3 + pi^2 xi)/6  (exact for Fermi-Dirac) */
++            double dd[2] = { pow(znu,3.)*(r11 - rb11)*6./pref, pow(znu,3.)*(r22 - rb22)*6./pref };
++            double xi[2];
++            for (int k=0;k<2;k++){ double x = dd[k]/(_PI_*_PI_); for (int it=0; it<60; it++){ double g = x*x*x + _PI_*_PI_*x - dd[k]; x -= g/(3*x*x + _PI_*_PI_); } xi[k]=x; }
++            /* muon net density for degeneracy delta at temperature Tg (FD, 2 spins), trapezoid in p */
++            auto dnmu = [&](double delta){ double m=_Mmu_, T=Tg, pmax = 40*T + 3*m + fabs(delta)*T; int N=400; double h=pmax/N, sum=0;
++                  for (int i=1;i<=N;i++){ double p=i*h, E=sqrt(p*p+m*m); double a=(E-delta*T)/T, b=(E+delta*T)/T;
++                        double fa = a>700?0:1./(exp(a)+1.), fb = b>700?0:1./(exp(b)+1.); double w = (i==N)?0.5:1.0; sum += w*p*p*(fa-fb); }
++                  return 2./(2*_PI_*_PI_)*sum*h; };
++            /* neutrality: x_e T^3/3 (1 + x_e^2/pi^2) = -Dn_mu(xi_mu - xi_e + x_e); iterate */
++            double xe = 0.;
++            for (int it=0; it<4; it++){ double dm = dnmu(xi[1] - xi[0] + xe); xe = -3.*dm/pow(Tg,3.); }
++            double Dnmu = dnmu(xi[1] - xi[0] + xe);
++            double conv = mpl*t/pow(_Tref_,2.);                 /* physical rate -> d/dt in code units (1/(H t)) */
++            if (lep_on != 1) Dnmu = 0.;
++            double b = lep_scale * sqrt(2.)*_GF_*Dnmu * conv;   /* V_mumu */
++            double a = -b;                                      /* V_ee = sqrt2 GF Dn_e = -V_mumu */
++            if (np_on == 1) { double ng = 2.*_Zeta3_/(_PI_*_PI_)*pow(Tg,3.); double Xp = 1./(1.+exp(-_Q_/Tg));
++                              a += sqrt(2.)*_GF_*(6.1e-10*11./4.)*ng*Xp * conv; }   /* + sqrt2 GF n_p on V_ee; n_B/n_gamma = eta_0*11/4 before e+e- annihilation */
++            /* -i[diag(a,b,0), r] in Gell-Mann coefficients (r01 = y1 - i y2, r02 = y4 - i y5, r12 = y6 - i y7) */
++            for (int o=0; o<=9; o+=9){
++                  double y1=y[o+1], y2=y[o+2], y4=y[o+4], y5=y[o+5], y6=y[o+6], y7=y[o+7];
++                  f[o+1] += -(a-b)*y2;  f[o+2] += (a-b)*y1;
++                  f[o+4] += -a*y5;      f[o+5] += a*y4;
++                  f[o+6] += -b*y7;      f[o+7] += b*y6;
++            }
++      }
++
+ 
+       
+ 
++
++      /* ---- Added to COFLASY: CP-even neutrino-neutrino thermal potential
++         V_nunu = -(8 sqrt2 GF <p> / (3 mZ^2)) (E + Ebar), energy-density matrices approximated as <E> x number matrices,
++         full matrix commutator. CP-even: dr/dt = -i[H, r], drbar/dt = +i[H, rbar] (same convention as e1, e2 in COFLASY).
++         Enabled by COFLASY_NUNU=1. ---- */
++      static int nunu_on = -1; static double nunu_scale = 1.0;
++      if (nunu_on < 0) { const char* e = getenv("COFLASY_NUNU"); nunu_on = (e && atoi(e)==1) ? 1 : 0;
++                         const char* q = getenv("COFLASY_NUNU_SCALE"); if (q) nunu_scale = atof(q); }
++      if (nunu_on == 1) {
++            typedef std::complex<double> cd;
++            const double MZ = 91187.6, s3 = sqrt(3.);
++            double Tnu  = znu*_Tref_/t;
++            double pav  = (7.*pow(_PI_,4.))/(180.*_Zeta3_) * Tnu;
++            double kap  = (8.*sqrt(2.)*_GF_/(3.*MZ*MZ)) * pav * pav * (3.*_Zeta3_/(4.*_PI_*_PI_)) * pow(Tnu,3.) * (mpl*t/pow(_Tref_,2.)) * nunu_scale;
++            auto mat = [&](const double* c, cd M[3][3]){
++                  M[0][0] = c[0] + c[3] + c[8]/s3; M[1][1] = c[0] - c[3] + c[8]/s3; M[2][2] = c[0] - 2.*c[8]/s3;
++                  M[0][1] = cd(c[1], -c[2]); M[1][0] = std::conj(M[0][1]);
++                  M[0][2] = cd(c[4], -c[5]); M[2][0] = std::conj(M[0][2]);
++                  M[1][2] = cd(c[6], -c[7]); M[2][1] = std::conj(M[1][2]); };
++            cd R[3][3], Rb[3][3], H[3][3];
++            mat(&y[0], R); mat(&y[9], Rb);
++            for (int i=0;i<3;i++) for (int j=0;j<3;j++) H[i][j] = -kap*(R[i][j] + Rb[i][j]);
++            auto addcomm = [&](cd X[3][3], double sgn, int o){      /* f[o+k] += Tr(C lambda_k)/2, C = sgn*(-i)[H,X] */
++                  cd C[3][3];
++                  for (int i=0;i<3;i++) for (int j=0;j<3;j++){ cd a=0; for (int k=0;k<3;k++) a += H[i][k]*X[k][j] - X[i][k]*H[k][j]; C[i][j] = sgn*cd(0,-1)*a; }
++                  f[o+1] += std::real(C[0][1]);  f[o+2] += -std::imag(C[0][1]);
++                  f[o+3] += 0.5*std::real(C[0][0] - C[1][1]);
++                  f[o+4] += std::real(C[0][2]);  f[o+5] += -std::imag(C[0][2]);
++                  f[o+6] += std::real(C[1][2]);  f[o+7] += -std::imag(C[1][2]);
++                  f[o+8] += std::real(C[0][0] + C[1][1] - 2.*C[2][2])/(2.*s3); };
++            if (getenv("COFLASY_NUNU_DEBUG")) { static double last = 1e9; double Tc = _Tref_/t; if (Tc < last - 1.0) { last = Tc;
++                  fprintf(stderr, "NUNUDBG T=%.2f kap=%.3e e1=%.3e e2=%.3e d31=%.3e dH(mu-tau)=%.3e |R01|=%.3e |R12|=%.3e\n", Tc, kap, e1, e2, d31,
++                          std::real(H[1][1]-H[2][2]), std::abs(R[0][1]), std::abs(R[1][2])); } }
++            addcomm(R, +1., 0); addcomm(Rb, -1., 9);
++      }
+       return GSL_SUCCESS;
+ }
+ 
+@@ -2014,7 +2099,7 @@ array<double, 18> ode_evolve(void* params, string filename="", string flush="no"
+ 
+       double elapsed_seconds_ode_evolve_double, time_limit, length_vec_ode_sol, write_ratio;
+       //set time limit for one ODE step in seconds; strongly depends on length_vec_ode_sol
+-      time_limit = 1;
++      time_limit = 60;
+       //set (inverse) step size for the ODE, I think we need >=2e5 to cover the full parameter space
+       length_vec_ode_sol = 2.e5;
+       // steps written to file (if safe="yes"): length_vec_ode_sol / write_ratio
+@@ -2110,8 +2195,10 @@ array<double, 18> ode_evolve(void* params, string filename="", string flush="no"
+ 
+       /* ---- initialize GSL ODE solver ---- */
+       const int dim = 20;
+-      const double epsabs = pow(10,-6);
+-      const double epsrel = pow(10,-5);
++      /* Tolerance scale from env COFLASY_EPSSCALE (default 1) for convergence tests (added to COFLASY) */
++      const char* es_ = getenv("COFLASY_EPSSCALE"); const double eps_scale = es_ ? atof(es_) : 1.0;
++      const double epsabs = eps_scale*pow(10,-6);
++      const double epsrel = eps_scale*pow(10,-5);
+       const double hstart = pow(10,-5);
+ 
+       gsl_odeiv2_system sys         = {ode_fun, jac, dim, ptr_params_ode};

@@ -1,0 +1,25 @@
+# 43 — Sterile-neutrino DM angle in the valley directions at 5, 10, 15 and 20 keV, so that the first excluded mass is found.
+v_mu_on_A1_155 m=5: exists
+v_e_on_A1_155 m=5: exists
+v_mu_on_A2_157 m=5: exists
+v_e_on_A2_157 m=5: s=3.252e-14:0.698 -> s=4.662e-14:0.862 => sin^2 2theta_DM = 5.4065e-14
+v_mu_off_A2.5_147 m=5: s=5.555e-14:0.692 -> s=8.028e-14:0.863 => sin^2 2theta_DM = 9.2980e-14
+v_e_off_A2.5_147 m=5: s=2.576e-14:0.662 -> s=3.890e-14:0.840 -> s=4.631e-14:0.927 => sin^2 2theta_DM = 4.9957e-14
+v_mu_on_A1_155 m=10: s=4.768e-14:0.885 => sin^2 2theta_DM = 5.3867e-14
+v_e_on_A1_155 m=10: s=2.066e-14:0.889 => sin^2 2theta_DM = 2.3250e-14
+v_mu_on_A2_157 m=10: s=3.186e-14:0.846 -> s=3.765e-14:0.964 => sin^2 2theta_DM = 3.9052e-14
+v_e_on_A2_157 m=10: s=8.411e-15:0.827 -> s=1.017e-14:0.949 => sin^2 2theta_DM = 1.0712e-14
+v_mu_off_A2.5_147 m=10: s=1.495e-14:0.819 -> s=1.824e-14:0.949 => sin^2 2theta_DM = 1.9210e-14
+v_e_off_A2.5_147 m=10: s=6.662e-15:0.799 -> s=8.337e-15:0.936 => sin^2 2theta_DM = 8.9051e-15
+v_mu_on_A1_155 m=15: s=2.534e-14:0.951 => sin^2 2theta_DM = 2.6634e-14
+v_e_on_A1_155 m=15: s=1.089e-14:0.952 => sin^2 2theta_DM = 1.1432e-14
+v_mu_on_A2_157 m=15: s=1.693e-14:0.926 => sin^2 2theta_DM = 1.8285e-14
+v_e_on_A2_157 m=15: s=4.432e-15:0.919 => sin^2 2theta_DM = 4.8208e-15
+v_mu_off_A2.5_147 m=15: s=7.943e-15:0.912 => sin^2 2theta_DM = 8.7065e-15
+v_e_off_A2.5_147 m=15: s=3.511e-15:0.901 => sin^2 2theta_DM = 3.8962e-15
+v_mu_on_A1_155 m=20: s=1.618e-14:0.970 => sin^2 2theta_DM = 1.6678e-14
+v_e_on_A1_155 m=20: s=6.910e-15:0.967 => sin^2 2theta_DM = 7.1442e-15
+v_mu_on_A2_157 m=20: s=1.081e-14:0.957 => sin^2 2theta_DM = 1.1296e-14
+v_e_on_A2_157 m=20: s=2.813e-15:0.954 => sin^2 2theta_DM = 2.9497e-15
+v_mu_off_A2.5_147 m=20: s=5.072e-15:0.952 => sin^2 2theta_DM = 5.3309e-15
+v_e_off_A2.5_147 m=20: s=2.228e-15:0.945 => sin^2 2theta_DM = 2.3581e-15

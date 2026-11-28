@@ -1,0 +1,10 @@
+# 06g — Helium and N_eff bounds along L_mu - L_tau (SM Table SIV, Letter bounds).
+# line data: output/06f_line_rev1.txt
+NH off  xi_mu>0: |xi_mu| < 0.216 (no th) | 0.293 (with th) | conservative sig_xi=0.016: 0.699 | Domcke criteria 1.002
+NH off  xi_mu<0: |xi_mu| < 0.640 (no th) | 0.835 (with th) | conservative sig_xi=0.016: 0.858 | Domcke criteria 1.007
+NH full xi_mu>0: |xi_mu| < 0.031 (no th) | 0.035 (with th) | conservative sig_xi=0.016: 0.118 | Domcke criteria 0.171
+NH full xi_mu<0: |xi_mu| < 0.060 (no th) | 0.065 (with th) | conservative sig_xi=0.016: 0.151 | Domcke criteria 0.165
+IH off  xi_mu>0: |xi_mu| < 0.682 (no th) | none up to 1.455 (with th) | conservative sig_xi=0.016: none up to 1.455 | Domcke criteria none up to 1.455
+IH off  xi_mu<0: |xi_mu| < none up to 1.455 (no th) | none up to 1.455 (with th) | conservative sig_xi=0.016: none up to 1.455 | Domcke criteria none up to 1.455
+IH full xi_mu>0: |xi_mu| < 0.091 (no th) | 0.160 (with th) islands [0.4, 0.5, 0.6, 0.8, 1.25] | conservative sig_xi=0.016: 0.618 (islands) | Domcke criteria 0.648
+IH full xi_mu<0: |xi_mu| < 0.038 (no th) | 0.102 (with th) islands [0.5, 0.6, 0.8, 1.5, 2.0] | conservative sig_xi=0.016: 0.155 (islands) | Domcke criteria 0.672

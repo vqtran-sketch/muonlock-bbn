@@ -1,0 +1,119 @@
+# 44 — Sterile-neutrino mass limits (nu_mu mixing) for every input under variants of the X-ray limits (SM Table SVI).
+# input [computed masses] | variant: m_cont (strong/ref/weak) ; m_max (strong/ref/weak), keV
+0.032 [5,10,20,25,40,50,60,70]
+   base    : 24.7 / 36.1 / 36.1 ; 48.5 / 51.5 / 52.5
+   spi95   : 24.7 / 36.1 / 36.1 ; 46.3 / 48.7 / 50.0
+   exp     : 36.1 ; 51.5
+   exp_noF : 51.6 ; 51.5
+   noF     : 51.6 ; 51.5
+   akita   : 36.4 ; 53.0
+   paired 3sig: McMillan 36.1;51.9, Cautun 36.1;52.3, Eilers 36.1;52.3, Nesti 24.7;49.0, Sofue 36.1;51.3
+   paired 95% : McMillan 36.1;49.2, Cautun 36.1;49.8, Eilers 36.1;49.8, Nesti 24.7;46.3, Sofue 36.1;48.4
+0.039 [5,10,20,25,40,50,60,70]
+   base    : 50.3 / 52.5 / 53.0 ; 50.3 / 52.5 / 52.9
+   spi95   : 47.4 / 50.1 / 51.3 ; 47.4 / 50.1 / 51.3
+   exp     : 52.5 ; 52.5
+   exp_noF : 52.5 ; 52.5
+   noF     : 52.5 ; 52.5
+   akita   : 53.5 ; 53.5
+   paired 3sig: McMillan 52.9;52.9, Cautun 53.0;52.9, Eilers 53.0;52.9, Nesti 50.3;50.3, Sofue 52.3;52.3
+   paired 95% : McMillan 50.5;50.5, Cautun 51.1;51.1, Eilers 51.1;51.1, Nesti 47.4;47.4, Sofue 49.7;49.7
+0.06 [5,10,20,50,60,70]
+   base    : 52.9 / 55.0 / 56.4 ; 52.8 / 55.0 / 56.4
+   spi95   : 50.5 / 52.7 / 53.7 ; 50.5 / 52.7 / 53.7
+   exp     : 55.0 ; 55.0
+   exp_noF : 55.0 ; 55.0
+   noF     : 55.0 ; 55.0
+   akita   : 55.7 ; 55.7
+   paired 3sig: McMillan 55.4;55.4, Cautun 56.1;56.1, Eilers 56.2;56.1, Nesti 52.9;52.8, Sofue 54.7;54.7
+   paired 95% : McMillan 53.0;53.0, Cautun 53.5;53.5, Eilers 53.5;53.5, Nesti 50.5;50.5, Sofue 52.4;52.4
+0.0023 [5,10,20,22,25,30,40,50,60,70]
+   base    : 16.0 / 16.0 / 16.2 ; 19.9 / 19.9 / 21.0
+   spi95   : 16.0 / 16.0 / 16.2 ; 19.9 / 19.9 / 21.0
+   exp     : 17.0 ; 17.8
+   exp_noF : 17.8 ; 40.5
+   noF     : 16.0 ; 40.5
+   akita   : 16.0 ; 20.0
+   paired 3sig: McMillan 16.0;19.9, Cautun 16.1;19.9, Eilers 16.2;21.0, Nesti 16.0;19.9, Sofue 16.1;19.9
+   paired 95% : McMillan 16.0;19.9, Cautun 16.1;19.9, Eilers 16.2;21.0, Nesti 16.0;19.9, Sofue 16.1;19.9
+0.0061 [5,10,20,22,25,30,40,50,60,70]
+   base    : 21.7 / 21.9 / 22.2 ; 41.2 / 41.8 / 41.9
+   spi95   : 21.7 / 21.9 / 22.2 ; 21.7 / 41.1 / 41.5
+   exp     : 23.2 ; 41.8
+   exp_noF : 23.2 ; 42.3
+   noF     : 21.9 ; 42.3
+   akita   : 21.9 ; 50.0
+   paired 3sig: McMillan 21.9;41.8, Cautun 22.0;41.8, Eilers 22.2;41.8, Nesti 21.7;41.2, Sofue 22.1;41.8
+   paired 95% : McMillan 21.9;41.3, Cautun 22.0;41.5, Eilers 22.2;41.5, Nesti 21.7;21.7, Sofue 22.1;40.9
+univLBT [5,10,20,22,25,30,40,50,60,70]
+   base    : 16.0 / 16.0 / 16.3 ; 19.9 / 19.9 / 21.1
+   spi95   : 16.0 / 16.0 / 16.3 ; 19.9 / 19.9 / 21.1
+   exp     : 17.1 ; 17.8
+   exp_noF : 17.8 ; 40.5
+   noF     : 16.0 ; 40.5
+   akita   : 16.0 ; 20.0
+   paired 3sig: McMillan 16.0;19.9, Cautun 16.1;19.9, Eilers 16.3;21.1, Nesti 16.0;19.9, Sofue 16.2;19.9
+   paired 95% : McMillan 16.0;19.9, Cautun 16.1;19.9, Eilers 16.3;21.1, Nesti 16.0;19.9, Sofue 16.2;19.9
+univD [5,10,20,22,25,30,40,50,60,70]
+   base    : 21.7 / 21.8 / 22.1 ; 41.1 / 41.7 / 41.8
+   spi95   : 21.7 / 21.8 / 22.1 ; 21.7 / 41.0 / 41.4
+   exp     : 23.1 ; 41.7
+   exp_noF : 23.1 ; 42.2
+   noF     : 21.8 ; 42.2
+   akita   : 21.8 ; 21.8
+   paired 3sig: McMillan 21.8;41.7, Cautun 21.9;41.7, Eilers 22.1;41.7, Nesti 21.7;41.1, Sofue 22.0;41.7
+   paired 95% : McMillan 21.8;41.1, Cautun 21.9;41.4, Eilers 22.1;41.4, Nesti 21.7;21.7, Sofue 22.0;22.0
+valleyA1_155 [5,10,15,20,25,30,35,40,45,50,60,70]
+   base    : 23.6 / 23.8 / 24.0 ; 44.5 / 46.6 / 47.7
+   spi95   : 23.6 / 23.8 / 24.0 ; 41.7 / 44.2 / 45.3
+   exp     : 28.8 ; 46.6
+   exp_noF : 28.8 ; 46.6
+   noF     : 23.8 ; 46.6
+   akita   : 23.8 ; 51.2
+   paired 3sig: McMillan 23.8;47.0, Cautun 23.9;47.5, Eilers 24.0;47.6, Nesti 23.6;44.5, Sofue 23.9;46.3
+   paired 95% : McMillan 23.8;44.7, Cautun 23.9;45.1, Eilers 24.0;45.1, Nesti 23.6;41.7, Sofue 23.9;42.3
+e_valleyA1_155 [5,10,15,20,25,30,35,40,45,50,55,60,70]
+   base    : 24.4 / 24.6 / 34.4 ; 48.1 / 50.8 / 51.8
+   spi95   : 24.4 / 24.6 / 34.4 ; 45.5 / 47.8 / 49.0
+   exp     : 34.4 ; 50.8
+   exp_noF : 50.8 ; 50.8
+   noF     : 24.6 ; 50.8
+   akita   : 24.6 ; 52.7
+   paired 3sig: McMillan 24.6;51.2, Cautun 25.0;51.7, Eilers 34.4;51.7, Nesti 24.4;48.1, Sofue 25.7;50.4
+   paired 95% : McMillan 24.6;48.3, Cautun 25.0;48.7, Eilers 34.4;48.7, Nesti 24.4;45.5, Sofue 25.7;47.5
+valleyA2_157 [5,10,15,20,25,30,35,40,45,50,60,70]
+   base    : 24.0 / 24.1 / 24.4 ; 46.2 / 48.3 / 49.9
+   spi95   : 24.0 / 24.1 / 24.4 ; 43.7 / 46.0 / 47.1
+   exp     : 32.3 ; 48.3
+   exp_noF : 34.7 ; 48.6
+   noF     : 24.1 ; 48.6
+   akita   : 24.1 ; 51.9
+   paired 3sig: McMillan 24.1;48.3, Cautun 24.2;49.7, Eilers 24.4;49.7, Nesti 24.0;46.2, Sofue 24.3;48.3
+   paired 95% : McMillan 24.1;46.4, Cautun 24.2;46.9, Eilers 24.4;46.9, Nesti 24.0;43.7, Sofue 24.3;45.7
+e_valleyA2_157 [5,10,15,20,25,30,35,40,50,55,60,70]
+   base    : 52.3 / 54.4 / 55.4 ; 52.2 / 54.4 / 55.4
+   spi95   : 49.7 / 52.1 / 53.0 ; 49.6 / 52.1 / 53.0
+   exp     : 54.4 ; 54.4
+   exp_noF : 54.4 ; 54.4
+   noF     : 54.4 ; 54.4
+   akita   : 54.8 ; 54.8
+   paired 3sig: McMillan 54.8;54.7, Cautun 55.2;55.2, Eilers 55.2;55.2, Nesti 52.3;52.2, Sofue 54.2;54.1
+   paired 95% : McMillan 52.4;52.4, Cautun 52.8;52.8, Eilers 52.8;52.8, Nesti 49.7;49.6, Sofue 51.8;51.8
+valley_off_A2.5_147 [5,10,15,20,25,30,35,40,50,55,60,70]
+   base    : 25.5 / 37.3 / 37.3 ; 49.8 / 52.1 / 52.8
+   spi95   : 25.5 / 37.3 / 37.3 ; 46.9 / 49.5 / 50.8
+   exp     : 37.3 ; 52.1
+   exp_noF : 52.2 ; 52.1
+   noF     : 52.2 ; 52.1
+   akita   : 53.3 ; 53.3
+   paired 3sig: McMillan 37.3;52.5, Cautun 37.3;52.8, Eilers 37.3;52.8, Nesti 25.5;49.8, Sofue 37.3;51.9
+   paired 95% : McMillan 37.3;50.0, Cautun 37.3;50.6, Eilers 37.3;50.6, Nesti 25.5;46.9, Sofue 37.3;49.1
+e_valley_off_A2.5_147 [5,10,15,20,25,30,35,40,50,55,60,70]
+   base    : 53.1 / 55.4 / 57.2 ; 53.1 / 55.3 / 59.3
+   spi95   : 50.9 / 53.0 / 54.1 ; 50.9 / 53.0 / 54.0
+   exp     : 55.4 ; 55.3
+   exp_noF : 55.4 ; 55.3
+   noF     : 55.4 ; 55.3
+   akita   : 56.4 ; 56.3
+   paired 3sig: McMillan 55.9;55.9, Cautun 56.8;58.8, Eilers 56.8;58.8, Nesti 53.1;53.1, Sofue 55.1;55.0
+   paired 95% : McMillan 53.4;53.3, Cautun 53.9;53.9, Eilers 53.9;53.9, Nesti 50.9;50.9, Sofue 52.7;52.7

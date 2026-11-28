@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+external/coflasy/upstream/
+external/coflasy/r185/
+external/coflasy/r187z/
+external/sterile-dm-lfa/
+refs/pdfs/*.pdf
+venv/

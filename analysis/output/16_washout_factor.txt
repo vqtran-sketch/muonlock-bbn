@@ -1,0 +1,11 @@
+# A  case  max|xi_e|/A (phi)  rms|xi_e|/A  f2_min  | sign-reversed fraction of phi (both cases finite)
+0.05  off  0.148 (180)  0.090  1.00
+0.05  full 0.228 (320)  0.132  0.89  | 29/36 reversed
+0.1   off  0.181 (180)  0.110  0.51
+0.1   full 0.215 (300)  0.138  0.43  | 32/36 reversed
+0.25  off  0.171 (180)  0.124  0.29
+0.25  full 0.209 (300)  0.138  0.20  | 32/36 reversed
+0.5   off  0.166 ( 70)  0.126  0.23
+0.5   full 0.207 (300)  0.138  0.16  | 32/36 reversed
+1     off  0.168 (260)  0.127  0.20
+1     full 0.206 (300)  0.137  0.16  | 31/35 reversed

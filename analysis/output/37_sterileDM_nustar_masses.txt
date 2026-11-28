@@ -1,0 +1,15 @@
+# 37 — Sterile-neutrino DM angle at masses in the NuSTAR range, so that crossings with NuSTAR limits are computed, not interpolated.
+0.0023 m=22: exists
+0.0023 m=25: exists
+0.0023 m=30: exists
+0.0061 m=22: s=3.012e-14:1.014 => sin^2 2theta_DM = 2.9701e-14
+0.0061 m=25: s=2.556e-14:1.028 => sin^2 2theta_DM = 2.4865e-14
+0.0061 m=30: s=2.022e-14:1.033 => sin^2 2theta_DM = 1.9567e-14
+univLBT m=22: s=7.578e-14:1.009 => sin^2 2theta_DM = 7.5092e-14
+univLBT m=25: s=6.552e-14:1.014 => sin^2 2theta_DM = 6.4641e-14
+univLBT m=30: s=5.324e-14:1.011 => sin^2 2theta_DM = 5.2667e-14
+univD m=22: s=3.213e-14:1.013 => sin^2 2theta_DM = 3.1734e-14
+univD m=25: s=2.720e-14:1.024 => sin^2 2theta_DM = 2.6568e-14
+univD m=30: s=2.145e-14:1.028 => sin^2 2theta_DM = 2.0860e-14
+0.032 m=25: s=4.138e-15:1.009 => sin^2 2theta_DM = 4.1010e-15
+0.039 m=25: s=3.165e-15:1.007 => sin^2 2theta_DM = 3.1440e-15

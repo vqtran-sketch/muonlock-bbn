@@ -1,0 +1,27 @@
+# 41 — Sterile-neutrino DM angle at 60 and 70 keV for every input of Letter Fig. 2(b) and the SM, where missing.
+mu_L0.0023 m=60: s=2.392e-14:0.936 -> s=2.555e-14:0.999 => sin^2 2theta_DM = 2.5566e-14
+mu_L0.0061 m=60: s=8.331e-15:0.930 -> s=8.958e-15:0.999 => sin^2 2theta_DM = 8.9640e-15
+mu_L0.032 m=60: exists
+mu_L0.039 m=60: exists
+mu_L0.06 m=60: exists
+mu_LunivLBT m=60: s=2.277e-14:0.937 -> s=2.431e-14:0.999 => sin^2 2theta_DM = 2.4329e-14
+mu_LunivD m=60: s=8.740e-15:0.930 -> s=9.398e-15:0.999 => sin^2 2theta_DM = 9.4049e-15
+v_mu_on_A1_155 m=60: s=3.294e-15:0.981 => sin^2 2theta_DM = 3.3578e-15
+v_e_on_A1_155 m=60: s=1.366e-15:0.994 => sin^2 2theta_DM = 1.3748e-15
+v_mu_on_A2_157 m=60: s=2.089e-15:0.984 => sin^2 2theta_DM = 2.1236e-15
+v_e_on_A2_157 m=60: exists
+v_mu_off_A2.5_147 m=60: s=9.675e-16:0.999 => sin^2 2theta_DM = 9.6861e-16
+v_e_off_A2.5_147 m=60: exists
+mu_L0.0023 m=70: s=2.029e-14:0.950 => sin^2 2theta_DM = 2.1352e-14
+mu_L0.0061 m=70: s=7.113e-15:0.943 -> s=7.540e-15:1.000 => sin^2 2theta_DM = 7.5422e-15
+mu_L0.032 m=70: s=9.027e-16:0.985 => sin^2 2theta_DM = 9.1655e-16
+mu_L0.039 m=70: s=6.879e-16:0.995 => sin^2 2theta_DM = 6.9165e-16
+mu_L0.06 m=70: s=3.635e-16:0.997 => sin^2 2theta_DM = 3.6451e-16
+mu_LunivLBT m=70: s=1.931e-14:0.950 => sin^2 2theta_DM = 2.0320e-14
+mu_LunivD m=70: s=7.463e-15:0.941 -> s=7.929e-15:1.000 => sin^2 2theta_DM = 7.9318e-15
+v_mu_on_A1_155 m=70: s=2.665e-15:0.982 => sin^2 2theta_DM = 2.7145e-15
+v_e_on_A1_155 m=70: s=1.091e-15:0.983 => sin^2 2theta_DM = 1.1103e-15
+v_mu_on_A2_157 m=70: s=1.685e-15:0.985 => sin^2 2theta_DM = 1.7105e-15
+v_e_on_A2_157 m=70: s=4.278e-16:1.000 => sin^2 2theta_DM = 4.2787e-16
+v_mu_off_A2.5_147 m=70: s=7.687e-16:0.997 => sin^2 2theta_DM = 7.7083e-16
+v_e_off_A2.5_147 m=70: s=3.319e-16:1.002 => sin^2 2theta_DM = 3.3125e-16

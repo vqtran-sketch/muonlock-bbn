@@ -1,0 +1,15 @@
+# 82 — Sensitivity of xi_e at BBN to delta_CP and to the theta_23 octant at the two L_mu - L_tau bounds, with V_lep.
+# synchronized code, full collisions, with V_lep, xi_e at T = 1.5 MeV (oscillation-averaged)
+# point variant delta th23[deg] xi_e  ratio_to_default  (xi_e from code read-out for default)
+m065 default            -  47.61 +0.019011 1.0000  code +0.019011  ndeg 0  404s
+m065 explicit_d0   0.0000  47.61 +0.019011 1.0000  ndeg 0  405s
+p035 default            -  47.61 -0.005673 1.0000  code -0.005673  ndeg 0  431s
+m065 d_pi2         1.5708  47.61 +0.018720 0.9847  ndeg 0  420s
+p035 d_pi2         1.5708  47.61 -0.005021 0.8849  ndeg 0  433s
+m065 d_pi          3.1416  47.61 +0.017327 0.9114  ndeg 0  402s
+p035 d_pi          3.1416  47.61 -0.006237 1.0993  ndeg 0  436s
+m065 oct_lo        0.0000  42.39 +0.017540 0.9226  ndeg 0  417s
+p035 oct_lo        0.0000  42.39 -0.003938 0.6941  ndeg 0  445s
+# COFLASY-C r187z, theta23 octant (delta_CP = 0 built in): xi_e(47.6 deg), xi_e(42.4 deg), ratio
+m065 +0.016358 +0.016119 0.9854
+p035 -0.008200 -0.007640 0.9318

@@ -1,0 +1,25 @@
+# 38 — Sterile-neutrino DM angle in the valley directions at 25, 30, 35 and 40 keV. Also a helper for scripts 41 and 43.
+v_mu_on_A1_155 m=25: s=1.210e-14:1.024 => sin^2 2theta_DM = 1.1817e-14
+v_e_on_A1_155 m=25: s=5.039e-15:0.998 => sin^2 2theta_DM = 5.0464e-15
+v_mu_on_A2_157 m=25: s=7.726e-15:0.979 => sin^2 2theta_DM = 7.8961e-15
+v_e_on_A2_157 m=25: s=2.004e-15:0.975 => sin^2 2theta_DM = 2.0547e-15
+v_mu_off_A2.5_147 m=25: s=3.576e-15:0.965 => sin^2 2theta_DM = 3.7039e-15
+v_e_off_A2.5_147 m=25: s=1.563e-15:0.961 => sin^2 2theta_DM = 1.6274e-15
+v_mu_on_A1_155 m=30: s=8.989e-15:1.002 => sin^2 2theta_DM = 8.9698e-15
+v_e_on_A1_155 m=30: s=3.839e-15:1.005 => sin^2 2theta_DM = 3.8189e-15
+v_mu_on_A2_157 m=30: s=6.007e-15:1.010 => sin^2 2theta_DM = 5.9461e-15
+v_e_on_A2_157 m=30: s=1.563e-15:1.011 => sin^2 2theta_DM = 1.5453e-15
+v_mu_off_A2.5_147 m=30: s=2.818e-15:1.013 => sin^2 2theta_DM = 2.7828e-15
+v_e_off_A2.5_147 m=30: s=1.238e-15:1.015 => sin^2 2theta_DM = 1.2195e-15
+v_mu_on_A1_155 m=35: s=7.134e-15:0.997 => sin^2 2theta_DM = 7.1585e-15
+v_e_on_A1_155 m=35: s=3.046e-15:1.006 => sin^2 2theta_DM = 3.0289e-15
+v_mu_on_A2_157 m=35: s=4.767e-15:1.015 => sin^2 2theta_DM = 4.6955e-15
+v_e_on_A2_157 m=35: s=1.240e-15:1.019 => sin^2 2theta_DM = 1.2175e-15
+v_mu_off_A2.5_147 m=35: s=2.236e-15:1.021 => sin^2 2theta_DM = 2.1895e-15
+v_e_off_A2.5_147 m=35: s=9.824e-16:1.027 => sin^2 2theta_DM = 9.5676e-16
+v_mu_on_A1_155 m=40: s=5.839e-15:0.988 => sin^2 2theta_DM = 5.9113e-15
+v_e_on_A1_155 m=40: s=2.493e-15:1.004 => sin^2 2theta_DM = 2.4833e-15
+v_mu_on_A2_157 m=40: s=3.902e-15:1.016 => sin^2 2theta_DM = 3.8402e-15
+v_e_on_A2_157 m=40: s=1.015e-15:1.022 => sin^2 2theta_DM = 9.9294e-16
+v_mu_off_A2.5_147 m=40: s=1.830e-15:1.026 => sin^2 2theta_DM = 1.7839e-15
+v_e_off_A2.5_147 m=40: s=8.041e-16:1.034 => sin^2 2theta_DM = 7.7760e-16

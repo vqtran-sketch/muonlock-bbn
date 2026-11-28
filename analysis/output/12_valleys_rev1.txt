@@ -1,0 +1,40 @@
+off A=0.5 phi*=  89.69 xi_e=-0.0045 Neff=3.0741 Yp=0.2483 dchi2=  3.73 ALLOWED
+off A=0.5 phi*=  90.31 xi_e=-0.0047 Neff=3.0742 Yp=0.2483 dchi2=  3.81 ALLOWED
+off A=0.5 phi*= 147.81 xi_e=-0.0005 Neff=3.0568 Yp=0.2472 dchi2=  1.17 ALLOWED
+off A=0.5 phi*= 269.69 xi_e=+0.0045 Neff=3.0741 Yp=0.2462 dchi2=  0.31 ALLOWED
+off A=0.5 phi*= 270.31 xi_e=+0.0047 Neff=3.0742 Yp=0.2461 dchi2=  0.30 ALLOWED
+off A=0.5 phi*= 327.81 xi_e=+0.0005 Neff=3.0568 Yp=0.2470 dchi2=  0.86 ALLOWED
+full A=0.5 phi*= 156.56 xi_e=+0.0066 Neff=3.0485 Yp=0.2455 dchi2=  0.08 ALLOWED
+full A=0.5 phi*= 337.19 xi_e=-0.0050 Neff=3.0508 Yp=0.2482 dchi2=  3.38 ALLOWED
+off A=1 phi*=  89.69 xi_e=+0.0057 Neff=3.1539 Yp=0.2464 dchi2=  1.82 ALLOWED
+off A=1 phi*=  90.31 xi_e=+0.0012 Neff=3.1542 Yp=0.2474 dchi2=  3.20 ALLOWED
+off A=1 phi*= 147.81 xi_e=-0.0013 Neff=3.0856 Yp=0.2474 dchi2=  1.91 ALLOWED
+off A=1 phi*= 269.69 xi_e=-0.0057 Neff=3.1537 Yp=0.2490 dchi2=  7.42 excluded
+off A=1 phi*= 270.31 xi_e=-0.0012 Neff=3.1542 Yp=0.2480 dchi2=  4.48 ALLOWED
+off A=1 phi*= 327.81 xi_e=+0.0013 Neff=3.0856 Yp=0.2468 dchi2=  1.01 ALLOWED
+full A=1 phi*= 158.44 xi_e=-0.0314 Neff=3.0564 Yp=0.2544 dchi2= 21.78 excluded
+full A=1 phi*= 338.44 xi_e=-0.0198 Neff=3.0694 Yp=0.2517 dchi2= 14.87 excluded
+off A=1.5 phi*=  89.77 xi_e=+0.0056 Neff=3.2644 Yp=0.2472 dchi2=  6.37 excluded
+off A=1.5 phi*=  90.23 xi_e=-0.0007 Neff=3.2647 Yp=0.2486 dchi2=  9.97 excluded
+off A=1.5 phi*= 147.42 xi_e=+0.0001 Neff=3.1214 Yp=0.2472 dchi2=  2.08 ALLOWED
+off A=1.5 phi*= 269.77 xi_e=-0.0056 Neff=3.2644 Yp=0.2497 dchi2= 13.81 excluded
+off A=1.5 phi*= 270.23 xi_e=+0.0007 Neff=3.2647 Yp=0.2483 dchi2=  8.95 excluded
+off A=1.5 phi*= 327.42 xi_e=-0.0001 Neff=3.1214 Yp=0.2473 dchi2=  2.18 ALLOWED
+full A=1.5 bracket [135,150] FAILED
+full A=1.5 phi*= 338.67 xi_e=-0.0338 Neff=3.0974 Yp=0.2548 dchi2= 22.85 excluded
+off A=2 phi*=  89.77 xi_e=+0.0095 Neff=3.3899 Yp=0.2473 dchi2= 13.00 excluded
+off A=2 phi*=  90.23 xi_e=+0.0103 Neff=3.3901 Yp=0.2471 dchi2= 12.72 excluded
+off A=2 phi*= 147.42 xi_e=-0.0008 Neff=3.1575 Yp=0.2475 dchi2=  3.41 ALLOWED
+off A=2 phi*= 269.77 xi_e=-0.0097 Neff=3.3897 Yp=0.2515 dchi2= 28.06 excluded
+off A=2 phi*= 270.23 xi_e=-0.0099 Neff=3.3902 Yp=0.2515 dchi2= 28.19 excluded
+off A=2 phi*= 327.42 xi_e=+0.0008 Neff=3.1575 Yp=0.2472 dchi2=  2.76 ALLOWED
+full A=2 bracket [135,150] FAILED
+full A=2 bracket [315,345] FAILED
+off A=2.5 phi*=  89.77 xi_e=+0.0164 Neff=3.5169 Yp=0.2469 dchi2= 21.58 excluded
+off A=2.5 phi*=  90.23 xi_e=+0.0152 Neff=3.5188 Yp=0.2471 dchi2= 22.05 excluded
+off A=2.5 phi*= 147.42 xi_e=-0.0035 Neff=3.1886 Yp=0.2481 dchi2=  5.56 ALLOWED
+off A=2.5 phi*= 269.77 xi_e=-0.0174 Neff=3.5139 Yp=0.2539 dchi2= 45.80 excluded
+off A=2.5 phi*= 270.23 xi_e=-0.0163 Neff=3.5173 Yp=0.2537 dchi2= 46.08 excluded
+off A=2.5 phi*= 327.42 xi_e=+0.0022 Neff=3.1893 Yp=0.2470 dchi2=  3.33 ALLOWED
+full A=2.5 phi*= 156.80 xi_e=+0.0491 Neff=3.1314 Yp=0.2376 dchi2= 12.86 excluded
+full A=2.5 bracket [315,345] FAILED

@@ -1,0 +1,10 @@
+# 84 — Check that the neutrino asymmetries at T = 10 MeV equal the inputs set at T = 20 MeV.
+# file | max over flavors of |Dn(T)/Dn(20 MeV) - 1| (flavors with |Dn|>1e-3 of max) at T = 15, 12, 10, 8 MeV
+asym_evolve_fig1_LmLt_NH_lep0.dat             5.94e-05 4.62e-05 5.41e-04 8.26e-03   start xi-ish [ 0.      0.1179 -0.1179]
+asym_evolve_fig1_LmLt_NH_lep1.dat             2.54e-04 6.15e-04 6.15e-04 6.15e-04   start xi-ish [ 0.      0.1179 -0.1179]
+asym_evolve_fig1_tauph_NH_lep0.dat            2.26e-03 1.42e-01 4.98e-01 5.46e-01   start xi-ish [ 0.0385 -0.0385  0.    ]
+asym_evolve_fig1_tauph_NH_lep1.dat            3.15e-04 2.45e-04 2.45e-04 2.45e-04   start xi-ish [ 0.0385 -0.0385  0.    ]
+asym_evolve_chk84_gen_A1_phi30_lep0.dat       3.48e-03 3.09e-01 1.54e+00 1.85e+00   start xi-ish [ 0.0853  0.0492 -0.1345]
+asym_evolve_chk84_gen_A1_phi30_lep1.dat       1.96e-08 2.61e-08 2.54e-08 4.65e-08   start xi-ish [ 0.0853  0.0492 -0.1345]
+asym_evolve_chk84_gen_A0.1_phi200_lep0.dat    4.90e-03 5.59e-01 2.70e+00 2.42e+00   start xi-ish [-0.0096 -0.0035  0.0131]
+asym_evolve_chk84_gen_A0.1_phi200_lep1.dat    2.56e-08 3.23e-08 3.16e-08 4.66e-08   start xi-ish [-0.0096 -0.0035  0.0131]

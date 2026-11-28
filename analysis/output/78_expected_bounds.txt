@@ -1,0 +1,10 @@
+# 78 — Expected bounds along L_mu - L_tau: the likelihood of script 06g with the Y_p and N_eff data set to the standard
+# line data: output/06f_line_rev1.txt
+NH off  xi_mu>0: |xi_mu| < 0.377 (no th) | 0.623 (with th) | conservative sig_xi=0.016: 0.795 | Domcke criteria 1.002
+NH off  xi_mu<0: |xi_mu| < 0.477 (no th) | 0.823 (with th) | conservative sig_xi=0.016: 0.887 | Domcke criteria 1.007
+NH full xi_mu>0: |xi_mu| < 0.048 (no th) | 0.050 (with th) | conservative sig_xi=0.016: 0.140 | Domcke criteria 0.171
+NH full xi_mu<0: |xi_mu| < 0.042 (no th) | 0.043 (with th) | conservative sig_xi=0.016: 0.130 | Domcke criteria 0.165
+IH off  xi_mu>0: |xi_mu| < 1.147 (no th) | none up to 1.455 (with th) | conservative sig_xi=0.016: none up to 1.455 | Domcke criteria none up to 1.455
+IH off  xi_mu<0: |xi_mu| < 1.212 (no th) | none up to 1.455 (with th) | conservative sig_xi=0.016: none up to 1.455 | Domcke criteria none up to 1.455
+IH full xi_mu>0: |xi_mu| < 0.065 (no th) | 0.130 (with th) islands [0.4, 0.5, 0.6, 0.8, 1.25] | conservative sig_xi=0.016: 0.605 (islands) | Domcke criteria 0.648
+IH full xi_mu<0: |xi_mu| < 0.063 (no th) | 0.129 (with th) islands [0.4, 0.5, 0.6, 0.8, 1.5, 2.0] | conservative sig_xi=0.016: 0.628 (islands) | Domcke criteria 0.672

@@ -1,0 +1,4 @@
+L_mu=0.039 m_s=50 keV: s0=1.243e-15 Omega/Omega_DM=1.099 -> sin^2 2theta_DM = 1.131e-15 (1058s)
+L_mu=0.032 m_s=50 keV: s0=1.592e-15 Omega/Omega_DM=1.076 -> sin^2 2theta_DM = 1.479e-15 (984s)
+L_mu=0.039 m_s=10 keV: s0=1.183e-14 Omega/Omega_DM=0.817 -> sin^2 2theta_DM = 1.448e-14 (1323s)
+L_mu=0.032 m_s=10 keV: s0=1.515e-14 Omega/Omega_DM=0.822 -> sin^2 2theta_DM = 1.844e-14 (1234s)

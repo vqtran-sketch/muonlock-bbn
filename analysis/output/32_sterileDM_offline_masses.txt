@@ -1,0 +1,7 @@
+# 32 — Sterile-neutrino DM angle without V_lep (L_mu = -L_tau = 0.032, likelihood; 0.039, criteria) at 5, 20 and 40 keV.
+0.032 m=5: s=1.119e-13:1.083 -> s=1.034e-13:1.033 => sin^2 2theta_DM = 1.0009e-13
+0.032 m=20: s=5.377e-15:0.936 -> s=5.747e-15:0.993 => sin^2 2theta_DM = 5.7850e-15
+0.032 m=40: s=1.861e-15:0.913 -> s=2.038e-15:0.997 => sin^2 2theta_DM = 2.0435e-15
+0.039 m=5: s=8.790e-14:1.049 => sin^2 2theta_DM = 8.3785e-14
+0.039 m=20: s=4.222e-15:0.953 => sin^2 2theta_DM = 4.4293e-15
+0.039 m=40: s=1.461e-15:0.939 -> s=1.557e-15:0.998 => sin^2 2theta_DM = 1.5599e-15

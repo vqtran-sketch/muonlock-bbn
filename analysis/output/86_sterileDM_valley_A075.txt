@@ -1,0 +1,13 @@
+# 86 — Sterile-neutrino DM mixing with nu_mu in the BBN-allowed valley with V_lep at A = 0.75, the largest |L_mu| resolved
+# A=0.75 phi=158.2 L=(-0.021496,+0.008598,+0.012898)
+m=5: s=3.025e-13:0.948 -> s=3.191e-13:0.983 => sin^2 2theta_DM = 3.2472e-13
+m=10: s=7.374e-14:0.970 => sin^2 2theta_DM = 7.6000e-14
+m=15: s=3.781e-14:1.005 => sin^2 2theta_DM = 3.7621e-14
+m=20: s=2.391e-14:1.009 => sin^2 2theta_DM = 2.3691e-14
+m=22: s=2.075e-14:1.014 => sin^2 2theta_DM = 2.0456e-14
+m=25: s=1.720e-14:1.019 => sin^2 2theta_DM = 1.6876e-14
+m=30: s=1.330e-14:1.028 => sin^2 2theta_DM = 1.2934e-14
+m=35: s=1.086e-14:1.037 => sin^2 2theta_DM = 1.0464e-14
+m=40: s=9.124e-15:1.055 -> s=8.645e-15:1.002 => sin^2 2theta_DM = 8.6265e-15
+m=45: s=7.879e-15:1.072 -> s=7.347e-15:1.001 => sin^2 2theta_DM = 7.3380e-15
+m=50: s=6.917e-15:1.088 -> s=6.355e-15:1.002 => sin^2 2theta_DM = 6.3451e-15

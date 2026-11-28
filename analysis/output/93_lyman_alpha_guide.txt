@@ -1,0 +1,4 @@
+# 93 — The illustrative Lyman-alpha guide of Akita et al. (arXiv:2507.20659, App. F, Eq. F3) for our asymmetries.
+mu_L0.0023 m_s=10 keV: Omega/Omega_DM=1.001 <p>0/T0=1.875 sqrt<p^2>0/T0=2.143 -> m_Lya=16.9 keV
+mu_L0.0023 m_s=16 keV: Omega/Omega_DM=1.030 <p>0/T0=1.816 sqrt<p^2>0/T0=2.076 -> m_Lya=16.4 keV
+mu_L0.032 m_s=16 keV: Omega/Omega_DM=1.008 <p>0/T0=2.013 sqrt<p^2>0/T0=2.275 -> m_Lya=18.0 keV

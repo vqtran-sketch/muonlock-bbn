@@ -1,0 +1,5 @@
+# 94 — Vector extraction of the NuSTAR decay-rate limits of Perez et al. 2017 (Galactic Center, arXiv:1609.00667, Fig. 7: coreNFW,
+Perez coreNFW: m 6.03-199.5 keV, 544 vertices; sin^2 2theta at 20/40/50 keV: 1.11e-13, 2.42e-14, 8.98e-15
+Perez sEIN: m 6.03-199.5 keV, 544 vertices; sin^2 2theta at 20/40/50 keV: 9.60e-14, 2.10e-14, 7.79e-15
+Perez NFW: m 6.03-199.5 keV, 544 vertices; sin^2 2theta at 20/40/50 keV: 7.05e-14, 1.54e-14, 5.72e-15
+Ng default: m 10.00-199.5 keV, 130 vertices; sin^2 2theta at 20/40/50 keV: 1.82e-13, 8.80e-15, 1.12e-14

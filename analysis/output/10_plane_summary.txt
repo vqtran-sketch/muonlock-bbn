@@ -1,0 +1,10 @@
+NH lep=0 A=0.05: allowed 36/36, failed 0, missing 0
+NH lep=0 A=0.1: allowed 25/36, failed 0, missing 0
+NH lep=0 A=0.25: allowed 8/36, failed 0, missing 0
+NH lep=0 A=0.5: allowed 4/36, failed 0, missing 0
+NH lep=0 A=1: allowed 2/36, failed 1, missing 0
+NH lep=1 A=0.05: allowed 34/36, failed 0, missing 0
+NH lep=1 A=0.1: allowed 22/36, failed 0, missing 0
+NH lep=1 A=0.25: allowed 5/36, failed 0, missing 0
+NH lep=1 A=0.5: allowed 0/36, failed 0, missing 0
+NH lep=1 A=1: allowed 0/36, failed 0, missing 0

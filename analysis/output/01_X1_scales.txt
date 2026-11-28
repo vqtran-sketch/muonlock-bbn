@@ -1,0 +1,36 @@
+# config {'dm31': 2.534e-15, 'Eavg_over_T': 3.15, 'xis': [0.003, 0.03, 0.24, 2.07], 'Ts': [20, 15, 12, 10, 8, 6, 5, 4]}
+# (1) lambda_mu/omega31 with xi_e=0 (electrophobic), omega31 = dm31/(2 <E>)
+xi_mu  T=  20 T=  15 T=  12 T=  10 T=   8 T=   6 T=   5 T=   4
+ 0.003 3.99e+05 3.25e+04 3.09e+03 3.27e+02 1.29e+01 7.47e-02 1.38e-03 3.93e-06
+ 0.030 3.99e+06 3.26e+05 3.09e+04 3.28e+03 1.29e+02 7.47e-01 1.38e-02 3.93e-05
+ 0.240 3.22e+07 2.63e+06 2.50e+05 2.64e+04 1.05e+03 6.03e+00 1.11e-01 3.17e-04
+ 2.070 4.44e+08 4.04e+07 3.98e+06 4.25e+05 1.68e+04 9.71e+01 1.79e+00 5.11e-03
+# (2) CP-even thermal mu term V_th,mu(<p>) = 8 sqrt2 GF <p> (rho+P)_mu/(3 MW^2)... compared with omega31; and e term
+T= 20.0  Vth_mu/om=4.471e+02  Vth_e/om=3.930e+03  H/om=8.867e-03
+T= 15.0  Vth_mu/om=2.365e+01  Vth_e/om=6.994e+02  H/om=3.741e-03
+T= 12.0  Vth_mu/om=1.671e+00  Vth_e/om=1.833e+02  H/om=1.915e-03
+T= 10.0  Vth_mu/om=1.409e-01  Vth_e/om=6.139e+01  H/om=1.108e-03
+T=  8.0  Vth_mu/om=4.264e-03  Vth_e/om=1.609e+01  H/om=5.675e-04
+T=  6.0  Vth_mu/om=1.766e-05  Vth_e/om=2.863e+00  H/om=2.394e-04
+T=  5.0  Vth_mu/om=2.651e-07  Vth_e/om=9.584e-01  H/om=1.386e-04
+T=  4.0  Vth_mu/om=5.924e-10  Vth_e/om=2.511e-01  H/om=7.094e-05
+# (3) muon share of L_mu and electron offset, xi_e=0, xi_mu=0.1
+T= 20.0  Dn_mu/Dn_numu=1.217e-01  x_e=-6.090e-03  MB/FD= 1.0031
+T= 15.0  Dn_mu/Dn_numu=3.137e-02  x_e=-1.571e-03  MB/FD= 1.0005
+T= 12.0  Dn_mu/Dn_numu=7.282e-03  x_e=-3.646e-04  MB/FD= 1.0001
+T= 10.0  Dn_mu/Dn_numu=1.598e-03  x_e=-8.002e-05  MB/FD= 1.0000
+T=  8.0  Dn_mu/Dn_numu=1.542e-04  x_e=-7.720e-06  MB/FD= 1.0000
+T=  6.0  Dn_mu/Dn_numu=2.812e-06  x_e=-1.409e-07  MB/FD= 1.0000
+T=  5.0  Dn_mu/Dn_numu=1.074e-07  x_e=-5.383e-09  MB/FD= 1.0000
+T=  4.0  Dn_mu/Dn_numu=7.491e-10  x_e=-3.759e-11  MB/FD= 1.0000
+# (4) equilibrium rates: muon decay (rest) and thermal-average time dilation <m/E> vs H
+T=10  Gamma_mu<m/E>/H = 5.895e+03   Gamma_mu/H [per muon]
+T=6  Gamma_mu<m/E>/H = 1.726e+04   Gamma_mu/H [per muon]
+T=5  Gamma_mu<m/E>/H = 2.519e+04   Gamma_mu/H [per muon]
+T=4  Gamma_mu<m/E>/H = 3.990e+04   Gamma_mu/H [per muon]
+T=3  Gamma_mu<m/E>/H = 7.191e+04   Gamma_mu/H [per muon]
+# (5) unlocking estimate: T where lambda_mu = omega31*S/D with S/D=1 (rough; xi_e=0)
+xi_mu=0.003: T_unlock ~ 6.87 MeV
+xi_mu=0.03: T_unlock ~ 6.09 MeV
+xi_mu=0.24: T_unlock ~ 5.51 MeV
+xi_mu=2.07: T_unlock ~ 4.88 MeV
