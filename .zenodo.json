@@ -1,0 +1,28 @@
+{
+  "title": "muonlock-bbn: code and numerical results for \"A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries\"",
+  "upload_type": "software",
+  "description": "Solvers, scripts and numerical outputs for the Letter and Supplemental Material \"A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries\" (arXiv:2611.37933). Residual muons carry an asymmetry that charge neutrality does not fix, and it gives neutrinos a CP-odd matter potential. The repository computes the neutrino flavor evolution with and without this potential, the helium bounds on lepton flavor asymmetries, the sterile-neutrino dark-matter limits, and every figure and table of the paper from the saved outputs.",
+  "creators": [
+    {
+      "name": "Tran, Van Que",
+      "affiliation": "National Center for Theoretical Sciences, National Taiwan University; Phenikaa Institute for Advanced Study, Phenikaa University",
+      "orcid": "0000-0003-4643-4050"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "lepton asymmetry",
+    "big-bang nucleosynthesis",
+    "neutrino oscillations",
+    "quantum kinetic equations",
+    "sterile neutrino dark matter"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2611.37933",
+      "relation": "isSupplementTo",
+      "scheme": "arxiv"
+    }
+  ]
+}
