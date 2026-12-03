@@ -1,0 +1,14 @@
+# 98 — Onset of the mu-tau swap of Fig. 1(a) in the two codes, and the single-momentum test (SM Sec. III, Comparison of the codes).
+# (1) Fig. 1(a): mu-tau sign changes [MeV]
+averaged: 6.179  4.857  4.378
+resolved: 5.669  4.420  3.914
+ratio   : 1.090  1.099  1.119
+# (2) script 69 markers [MeV]: 99% 95% 90% 50% 0%
+coflasy_peff1                     7.907   7.237   7.002   6.446   6.176
+optA_scale1_N20                   7.282   6.665   6.436   5.921   5.672
+optA_scale1_N60                   7.263   6.647   6.418   5.906   5.657
+optA_scale1_N40_pavgboth          7.936   7.263   7.014   6.470   6.198
+optA_scale1_N40_lep1              5.040   4.933   4.867   4.563  20.000
+optA_scale1_N40_pavgboth_lep1     5.081   4.973   4.906   4.612  20.000
+single momentum vs averaged, max rel. difference over markers: 0.0038
+with V_lep, 50% marker: resolved 4.563, single momentum 4.612, rel. +0.0108

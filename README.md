@@ -2,7 +2,7 @@
 
 Code and numerical results for
 
-> V. Q. Tran, *A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries* (Letter and Supplemental Material), arXiv (2026).
+> V. Q. Tran, *A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries* (Letter and Supplemental Material), arXiv:2611.37933 [hep-ph] (2026).
 
 Residual muons carry an asymmetry that charge neutrality does not fix, and it gives neutrinos the CP-odd matter potential
 V_lep = sqrt2 G_F diag(n_p - Dn_mu, Dn_mu, 0). This repository contains the solvers and scripts that compute the neutrino flavor evolution with
@@ -64,15 +64,18 @@ Table numbers follow the arXiv version (SI, SII, ...); the journal version numbe
 | bounds with the full-collision code | `33_fullcoll_bounds.py` |
 | flavor-universal bound L < 5.7e-4 | `22_sterileDM_univ_consistent.py` |
 | adiabatic fractions 64% / 32% / 0.94 | `59_crossing_check.py`, `92_sm_table_adiabatic.py` |
+| read-out and convergence of the adiabatic fractions | `97_crossing_readout.py` |
 | e± thermal potential switched off (transfer about 4 times smaller) | `90_thermal_e_off.py` |
 | start temperature, degeneracies at T = 10 MeV, band around xi_e = xi_mu | `87_start_temperature.py`, `84_xi_at_10MeV_check.py` (traces of `07a`), `85_band_xie_eq_ximu.py` |
+| physical asymmetries at T = 20 to 10 MeV (muon share 10%, nu_mu 6% below its initial value), muon equilibration rate | `96_initial_equilibrium.py` |
+| onset of the mu-tau swap in Fig. 1(a) (6.18 vs 5.67 MeV) and the single-momentum test | `69_fig1a_onset.py`, `98_fig1a_onset_summary.py` |
 | CP phase and theta_23 octant; baryonic term; collision-rate scaling | `82_cp_octant_check.py`, `76_baryon_term_bounds.py`, `77_collscale_nolep.py` |
 | ATAO and full-matrix checks | `58_atao_benchmarks.py`, `80_crossing_codeC_vs_sync.py` (runs from `60_fullqke_run.py`, `60b_stage1.py`) |
 | synchronization margin | `49_sync_margin_profile.py` |
 | full transport of Froustey & Pitrou | `29_nevo_comparison.py` |
 | washout factor 6 -> 5, tauphobic line, QCD transition | `16_washout_factor.py`, `14_tauphobic_bound.py`, `15_tauphobic_QCD.py` |
 | valleys and their status | `12`, `12b`, `17_valley_largeA.py`, `24`, `54_plane_valley_r187.py`, `57_valley_linestat_r187.py` |
-| mass limits (18 keV expected, 16 keV observed with V_lep; 52 keV without; largest allowed masses) | `44_mass_edge_variants.py`, `79`, `89_valley_A075_masslimit.py` |
+| mass limits: largest allowed mass about 20 keV with V_lep and about 50 keV without (observed X-ray limits); lightest excluded mass 16 keV observed and 18 keV expected with V_lep | `44_mass_edge_variants.py`, `79`, `89_valley_A075_masslimit.py` |
 | valley at A = 0.75 (27 keV expected) | `86_sterileDM_valley_A075.py`, `89` |
 | Lyman-alpha guide 16.4-16.9 keV / 18.0 keV | `93_lyman_alpha_guide.py` |
 | depletion of L_mu by sterile-neutrino production | `27_postproduction_bbn.py` |
@@ -118,6 +121,11 @@ the code of Akita et al. in `external/sterile-dm-lfa`.
 - Sterile-neutrino production code (Akita, Hamaguchi, Ovchynnikov, arXiv:2507.20659; GPL-3.0): not redistributed; used unmodified.
 - Full-transport grids (Froustey & Pitrou, arXiv:2405.06509; Zenodo 10.5281/zenodo.11123225; CC-BY-4.0): `refs/data/froustey_pitrou_2405.06509`.
 - Hitomi limits (Dessert et al., arXiv:2305.17160; MIT) and INTEGRAL/SPI limits (Fischer et al., arXiv:2211.06200; MIT): `refs/data/xray`.
+
+## AI assistance
+
+Parts of the numerical work and of the documentation were assisted by AI tools (Anthropic's Claude Opus 5.5 and OpenAI's GPT-6.2).
+The author checked the results and is responsible for the material.
 
 ## License
 

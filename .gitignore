@@ -7,3 +7,6 @@ external/coflasy/r187z/
 external/sterile-dm-lfa/
 refs/pdfs/*.pdf
 venv/
+
+# generated at run time by analysis/scripts/69_fig1a_onset.py
+analysis/output/69_fig1a_onset/_sfqke_fc_*.py

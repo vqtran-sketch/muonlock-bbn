@@ -1,0 +1,28 @@
+# 97 — Read-out and convergence of the collisionless adiabatic fractions of Table S3 (SM Sec. IV, Adiabaticity).
+# xi_mu     mass   mtavg   tavg   (tavg/mass - 1)   [reference runs, start T = 7 MeV, rtol 1e-10]
+ -0.6758  0.9351  0.9351  1.0778   +0.153
+ -0.3500  0.8163  0.8089  1.0127   +0.241
+ -0.1800  0.6655  nan  0.6332   -0.048
+ -0.1000  0.7798  nan  0.7096   -0.090
+ -0.0707  0.6560  0.6463  0.6360   -0.031
+ -0.0650  0.6356  0.6266  0.6554   +0.031
+ -0.0550  0.6145  0.6013  0.5927   -0.036
+ -0.0450  0.4909  0.5005  0.4965   +0.011
+ -0.0400  0.3447  0.3662  0.3186   -0.076
+ +0.0354  0.3208  0.3074  0.3065   -0.045
+ +0.0400  0.3989  0.3693  0.3769   -0.055
+ +0.0450  0.4091  0.4151  0.3733   -0.088
+ +0.0500  0.4251  0.4299  0.4286   +0.008
+ +0.0707  0.5596  0.5580  0.5310   -0.051
+ +0.1000  0.6918  nan  0.6952   +0.005
+ +0.1800  0.8301  nan  0.8646   +0.042
+ +0.3500  0.9720  0.9692  1.0670   +0.098
+ +0.6758  0.9140  0.9165  1.0808   +0.182
+# convergence: mass read-out relative to the reference run
+ximu+0.0354_lep1_Ts6.5_rtol1e-10   mass 0.3212  ref 0.3208  rel. change +1.1e-03
+ximu+0.0354_lep1_Ts7.5_rtol1e-10   mass 0.3209  ref 0.3208  rel. change +3.8e-04
+ximu-0.0650_lep1_Ts6.5_rtol1e-10   mass 0.6355  ref 0.6356  rel. change -1.0e-04
+ximu-0.0650_lep1_Ts7.5_rtol1e-10   mass 0.6356  ref 0.6356  rel. change +3.2e-05
+ximu+0.6758_lep1_Ts6.5_rtol1e-10   mass 0.9142  ref 0.9140  rel. change +2.3e-04
+ximu+0.6758_lep1_Ts7.5_rtol1e-10   mass 0.9139  ref 0.9140  rel. change -6.3e-05
+ximu+0.6758_lep1_Ts7_rtol1e-11     mass 0.9140  ref 0.9140  rel. change -1.3e-10
