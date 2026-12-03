@@ -1,5 +1,7 @@
 # muonlock-bbn
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24767477.svg)](https://doi.org/10.5281/zenodo.24767477)
+
 Code and numerical results for
 
 > V. Q. Tran, *A muon matter potential tightens nucleosynthesis bounds on lepton flavor asymmetries* (Letter and Supplemental Material), arXiv:2611.37933 [hep-ph] (2026).
@@ -130,4 +132,6 @@ The author checked the results and is responsible for the material.
 ## License
 
 MIT for the code and the numerical results of this repository (`LICENSE`). Third-party data keep their licenses.
-Please cite the paper when using this material.
+Please cite the paper when using this material, and for the code and data the Zenodo record:
+V. Q. Tran, muonlock-bbn: code and numerical results, Zenodo, version v1.0.0, doi:10.5281/zenodo.24767477 (2026).
+The concept DOI 10.5281/zenodo.24767476 always resolves to the latest version.
